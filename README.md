@@ -35,8 +35,12 @@ Java_Project/
 ├── .gitignore
 ├── README.md
 ├── 01_sql_schema_and_data.sql
+│
 ├── api-collection/
 │   └── Ecommerce - User APIs.postman_collection.json
+│
+├── diagrams/
+│   └── ER.png
 │
 ├── ecommerce-backend/
 │   ├── pom.xml
@@ -50,7 +54,7 @@ Java_Project/
 │
 └── src/main/resources/
     └── application.properties
-```
+
 
 ---
 
